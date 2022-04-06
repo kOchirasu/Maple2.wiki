@@ -1,0 +1,298 @@
+Int | Value
+----|-------------
+  1 | Null
+  2 | Develop
+  3 | CBT
+  4 | Season1
+  5 | Season2
+  6 | Season3
+  7 | KarkarIsland
+  8 | PotentialAbility
+  9 | MassiveOxQuiz
+ 10 | TimeAttackDungeon
+ 11 | AricariDailyQ
+ 12 | KatvanDungeon
+ 13 | RuneBlader
+ 14 | Balrogitem1st
+ 15 | Balrogitem2nd
+ 16 | Balrogitem3rd
+ 17 | EliteRenewal
+ 18 | FieldEventSpawn
+ 19 | DungeonBoss_4P
+ 20 | MusicInstrument
+ 21 | Fishing
+ 22 | HabiToken
+ 23 | ItemOptionProbability
+ 24 | Darkblossom
+ 25 | ItemRemakeOption
+ 26 | DetectSkillHack
+ 27 | Barkhant
+ 28 | CompactControl
+ 29 | PvPRankingDuelMode
+ 30 | Striker
+ 31 | MassiveDanceDanceStop
+ 32 | ItemDropRenewal
+ 33 | MesoMarket
+ 34 | ArcadeCrazyMonkeyOcean
+ 35 | LuaCorrectionPen
+ 36 | ArcadeSpringFarm
+ 37 | CNContents
+ 38 | SuperWorldChat
+ 39 | RewardPreview
+ 40 | ArcadeSystem
+ 41 | NutaNuta
+ 42 | EventBossRush
+ 43 | EventMapEnterUI
+ 44 | EventDuckyCardGame
+ 45 | ArcadePapulatus
+ 46 | TorrentOfDark
+ 47 | ShadowExpedition
+ 48 | ShadowCataclysm
+ 49 | EventSlimeCardGame
+ 50 | SoulBinder
+ 51 | ExtendLevel55
+ 52 | ExtendLevel60
+ 53 | ExtendLevel65
+ 54 | ExtendLevel70
+ 55 | ExtendLevel80
+ 56 | ExtendLevel90
+ 57 | ExtendLevel99
+ 58 | CharacterAbility
+ 59 | ItemSocketSystem
+ 60 | GameDictionary
+ 61 | JazzInstrument
+ 62 | Kandura
+ 63 | ChaosPapulatus
+ 64 | EventMassiveDungeon
+ 65 | ShadowExpedition2nd
+ 66 | ShrineOfGuidance
+ 67 | DoubleImpactStory
+ 68 | itemOptionRenewal
+ 69 | ItemRePacking
+ 70 | UGCMapFun
+ 71 | SkinBreak
+ 72 | Maview
+ 73 | PCBang
+ 74 | MeratUI
+ 75 | VisitorBook
+ 76 | InGameRank
+ 77 | RenewalDungeonQuest01
+ 78 | ContentsGuide01
+ 79 | EnableGoToNpc
+ 80 | RedMerat
+ 81 | RedMeratShop
+ 82 | Gift
+ 83 | GiftUgc
+ 84 | GiftPremium
+ 85 | UGCMarket
+ 86 | PremiumShop
+ 87 | VIP
+ 88 | VIPDungeon
+ 89 | ItemDungeon
+ 90 | Mastery
+ 91 | PvpTestSeason
+ 92 | CashShop
+ 93 | ResetServer
+ 94 | MustBeModified
+ 95 | PirateOcean
+ 96 | SnowKingdom
+ 97 | DarkCastle
+ 98 | ItemPartyDungeon
+ 99 | Club
+100 | VIPAirTaxi
+101 | NPCPortal01
+102 | MasterySecond
+103 | MagicScroll01
+104 | GuildHouse01
+105 | AdventureBar
+106 | DungeonLimitMesoRevival
+107 | SkinSocket
+108 | WebGuide
+109 | MusicConcert
+110 | RedMeratConstruct
+111 | RedMeratUGCDesign
+112 | RedMeratUGCBanner
+113 | QuestChapter00
+114 | MagicScroll03
+115 | GemDamageFont
+116 | GemTombStone
+117 | GemSwim
+118 | GemCharEffect
+120 | GemEffect
+121 | GemPetSkin
+122 | GemMeta
+123 | QuestProgress
+124 | ItemMerge
+125 | UGCMapOX
+126 | DungeonRank01
+127 | DungeonRank02
+128 | GuildSystem01
+129 | BagRenewal01
+130 | InventoryBank
+131 | PetDevelop
+132 | ReverseRaid01
+133 | QuestNavigation
+134 | GuildMinigame01
+135 | GuildRaid01
+119 | GemFishingRod
+136 | HiddenStatAdd01
+137 | HiddenStatAdd02
+138 | EnchantScrollTab01
+139 | RestoreScrollTab01
+140 | FractoScrollTab01
+141 | ProtectedScrollTab01
+142 | ChaosRaid
+143 | LiveBroadCast
+144 | VIPGM
+145 | MeratAirTaxi
+146 | GlobalTransferType
+147 | GlobalTransferTypeNA
+148 | GuildBank01
+149 | GlobalQuestRewardItem
+150 | OptionBlock01
+151 | EnchantBind01
+152 | WebBrowserPopup
+153 | OptionBlockWeapon
+154 | OptionBlockArmor
+155 | OptionBlockAccessory
+156 | PetBase
+157 | PetBattle
+158 | Skin2tab
+159 | ItemExtraction
+160 | BlockExpelDungeonRoom
+161 | Mentoring
+162 | DailyMission
+163 | FindDungeonHelp
+164 | PetSkillStudy
+165 | FameContents
+166 | PcIllustOption
+167 | PetButton01
+168 | PetTrade01
+169 | HappyBirthday
+170 | PetRemake01
+171 | PetRemakeBlock01
+172 | PetRemakeBlock02
+173 | AutoMastery02
+174 | SurvivalContents01
+175 | SurvivalContents02
+176 | SurvivalContents03
+177 | SurvivalContentsTeam
+178 | SurvivalContentsGroggy
+179 | SurvivalObserver
+180 | PetTradeKR01
+181 | BlackmarketMaxPrice
+182 | ItemRePacking02
+183 | OptionBlock02
+184 | EnchantTransform01
+185 | ItemSocketTransfer01
+186 | QuestPostbox
+187 | UGCMarketMusicScore
+188 | WorldBossDungeon
+189 | FameChallengeDungeon
+190 | PremiumMarketPreListening
+191 | RideShareAuthority
+192 | HiddenStatAdd03
+193 | HoldAttack
+194 | MouseContoller
+195 | AniKeyTextV2
+196 | Peachy01
+197 | StatScale_01
+198 | StatScale_02
+199 | StatScale_03
+200 | StatScale_04
+201 | GamePad
+202 | EnableCustomColor
+203 | NaColorSystem
+204 | DungeonRewardCountJoin01
+205 | DungeonRewardCountJoin02
+206 | MeratMessage
+207 | AchieveReward01
+208 | AchieveRewardMakeUp
+209 | AdventureLevel
+210 | PartyDamageMeter
+211 | TriggerEditorHelpURL
+212 | ConstructExp
+213 | UserGeneratedDungeon_01
+214 | CashCharge
+215 | GamePadVibration
+216 | MainMenuText
+217 | UseNumberString
+218 | TriggerVoiceDuration
+219 | WorldChampionMushroom
+220 | EmptyHouse
+221 | DungeonSmartMatch
+222 | WaterMark
+223 | JobChange_01
+224 | LapentaDungeon
+225 | EnchantReformation01
+226 | OHItemAdditionalLevel01
+227 | FreeSkin2tab
+228 | ItemStoreMoveDisable01
+229 | NextEpicQuestGuide
+230 | EnchantExpansion01
+231 | GuildSkillSystem01
+232 | Lapenshard01
+233 | FittingDollEquipAll
+234 | RazorChroma
+235 | GamePadLStickMoveSensitivity
+236 | SplashIncludeCaster
+237 | MushKingRoyaleModeSelect
+238 | FoundersPackMode
+239 | NxAFoundersPack
+240 | UGD
+241 | SwitchWeaponLR
+242 | HousingLevelhurdle
+243 | DirectQuestFindParty
+244 | HighlightGameMenu
+245 | ChatFormat
+246 | StatScore_01
+247 | PartyVoteKick
+248 | JobChange_02
+249 | MouseInteract
+250 | Closet
+251 | HousingDownsize
+252 | EnchantDisableBreak01
+253 | Kritias_2018_12
+254 | Newbie
+255 | AutoNewEquipSet
+256 | Blueprint
+257 | EnchantedGearItemBreak01
+258 | PetEvolution01
+259 | BlueprintMarket
+260 | InventoryPieceTab
+261 | ChatEmoticon
+262 | HiddenStatAdd04
+263 | SummonPetSkill
+264 | FameCompletionTicket
+265 | ColosseumDungeon
+266 | MonsterBuffFilter
+267 | ComboKeyCoolTime
+268 | MesoMarketToken
+269 | MesoMarketNA
+271 | Discord
+270 | LUA_itemRemakeOption
+272 | ScreenshotWebSend
+273 | MSRebuild
+274 | DungeonFindRenewal01
+275 | Peachy02
+276 | AdventureLevelMission
+277 | PeachyRecommended
+278 | ItemSocketExpansion100
+279 | GemStoneUpgrade100
+280 | LapenshardUpgrade100
+281 | UGCMapDelegator
+282 | PetRePackingInfoOpen
+283 | RedMeratMaid
+284 | TurkaDungeon
+285 | Wedding
+286 | WeddingBlockSex
+287 | WeddingBlockAge
+288 | MassiveHideAndSeek
+289 | MeratMarketNewBM
+290 | Payback
+291 | GachaCapsuleMachine
+292 | RedMeratBeauty
+293 | RedMeratSmartPush
+294 | UnlimitedEnchant
+295 | WaterGunBattle
+296 | MeratMarketClosing
