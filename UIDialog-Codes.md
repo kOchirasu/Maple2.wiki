@@ -1,3 +1,82 @@
+# Windows
+Int  | Value
+-----|----------------------
+   1 | WorldMap
+   2 | Mail
+   3 | Commuty
+   4 | Guild
+   5 | LevelUp
+   6 | Arcade
+   7 | Option
+   8 | Character
+   9 | Inventory
+  10 | Skill
+  11 | Quest
+  12 | Achieve
+  13 | DungeonSearch
+  14 | Maview
+  15 | MeratMarket
+  16 | CashShop
+  17 | Beauty
+  18 | BlackMarket
+  19 | IndividualBattle
+  20 | CharacterAbility
+  21 | Design
+  22 | Home
+  23 | VIP
+  24 | Mastery
+  25 | PartySearch
+  26 | LearningQuest
+  27 | CompactKey
+  28 | Dictionary
+  29 | Ranking
+  30 | BeautyHair
+  31 | BeautyItem
+  32 | BeautySkin
+  33 | Club
+  34 | EpicRestart
+  35 | LevelUpPackage
+  36 | AdventureBar
+  37 | StampEvent
+  38 | AttendGift
+  39 | Pet
+  40 | LiveBroadCast
+  41 | TimeRunEvent
+  42 | Mentoring
+  43 | DailyMission
+  44 | FamePointBoard
+  45 | GalleryEvent
+  46 | SkyFortress
+  47 | Rps
+  48 | CharacterSelect
+  49 | GameExit
+  50 | SurvivalMap
+  51 | AdventureLevel
+  52 | WorldChampion
+  53 | CashAttend
+  54 | ChangeJob
+  55 | Lapenshard
+  56 | MushkingRoyal
+  57 | CoupleDanceEvent
+  58 | MeratCharge
+  59 | PssbShop
+  60 | CollectItemGroupEvent
+  61 | BingoEvent
+  62 | Payback
+  63 | Wedding
+1000 | MarketGroup
+1001 | CharacterGroup
+1002 | ContentsGroup
+1003 | GameGroup
+1004 | CommunityGroup
+2000 | GamePad_SystemGroup
+2001 | GamePad_CharacterGroup
+2002 | GamePad_ContentsGroup
+2003 | GamePad_GameGroup
+2004 | GamePad_CommunityGroup
+2005 | GamePad_MarketGroup
+
+# Components
 Int   | Hex    | Value
 ------|--------|-----------------------------------
 10001 | 0x2711 | UIMyInfoDialog
