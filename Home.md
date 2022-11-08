@@ -54,14 +54,14 @@ export GAME_PORT=<GAME_SERVER_PORT>
 export GRPC_CHANNEL_PORT=<GAME_GRPC_CHANNEL_PORT>
 ```
 
-### Metadata Ingestion:
+### Metadata Ingestion (`maple-data`):
 1. Environment variables should be set as documented above.
 2. `dotnet run --project Maple2.File.Ingest` or equivalent
 
 If a new table is added, you will need to drop the database and run the ingest tool again.
 
-### Database Management:
-Before running any `dotnet ef` commands, you will need to setup your environment variables:
+### Game Database Management (`game-server`):
+Before running any `dotnet ef` commands, you will need to be in the `Maple2.Server.World` directory and setup your environment variables:
 ```sh
 $env:GAME_DB_CONNECTION="Server=localhost;Database=game-server;User=root;Password=maplestory;oldguids=true"
 $env:DATA_DB_CONNECTION="Server=localhost;Database=maple-data;User=root;Password=maplestory;oldguids=true"
