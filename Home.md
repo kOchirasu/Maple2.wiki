@@ -7,7 +7,8 @@ Welcome to the Maple2 wiki!
 
 ### Prerequisites:
 - IDE of your choice ([Rider](https://www.jetbrains.com/rider/), [VSCode](https://code.visualstudio.com/), [Visual Studio](https://visualstudio.microsoft.com/))
-- [.NET 6.0](https://dotnet.microsoft.com/en-us/download/dotnet/6.0)
+- [.NET 7.0](https://dotnet.microsoft.com/en-us/download/dotnet/7.0)
+- [EF Core CLI](https://learn.microsoft.com/en-us/ef/core/cli/dotnet)
 - [MySQL](https://dev.mysql.com/downloads/installer/)
   - Make note of your `user` and `password` which will be needed for the connection string.
 - [MapleStory2 Client](https://drive.google.com/file/d/1NxSNP7AB-BgPlYavXPAuTi1ay2TR0uwV/view)
@@ -20,7 +21,7 @@ Welcome to the Maple2 wiki!
 
 - [Maple2.File.Ingest](https://github.com/kOchirasu/Maple2/tree/master/Maple2.File.Ingest)
 ```sh
-export MS2_ROOT="C:/Nexon/Library/Library/maplestory2/"
+export MS2_ROOT="C:/Nexon/Library/maplestory2/"
 export DATA_DB_CONNECTION="Server=localhost;Database=maple-data;User=root;Password=maplestory;oldguids=true"
 ```
 
@@ -56,6 +57,47 @@ export GRPC_CHANNEL_PORT=<GAME_GRPC_CHANNEL_PORT>
 ### Metadata Ingestion:
 1. Environment variables should be set as documented above.
 2. `dotnet run --project Maple2.File.Ingest` or equivalent
+
+If a new table is added, you will need to drop the database and run the ingest tool again.
+
+### Database Management:
+Before running any `dotnet ef` commands, you will need to setup your environment variables:
+```sh
+$env:GAME_DB_CONNECTION="Server=localhost;Database=game-server;User=root;Password=maplestory;oldguids=true"
+$env:DATA_DB_CONNECTION="Server=localhost;Database=maple-data;User=root;Password=maplestory;oldguids=true"
+```
+
+#### Initializing the Database:
+Using EF Core CLI (running in powershell):
+```sh
+dotnet ef database update
+```
+
+#### Creating a Migration:
+When making changes to the schema (`Maple2.Database.Model`), you will need to generate a migration to apply the changes to existing tables. This can be done by running:
+```sh
+dotnet ef migrations add $NAME
+```
+
+If you need to regenerate the migration, first remove it:
+```
+dotnet ef database update $OLD_VERSION
+dotnet ef migrations remove
+```
+
+> **Note:** Ensure that `Maple2.Server.World/Migrations/Ms2ContextModelSnapshot.cs` is also reverted properly. (The tool always seems to mess it up, so you might have to manually revert it through git)
+
+
+#### Applying a Migration:
+To apply the latest migration, you can again just run:
+```sh
+dotnet ef database update
+```
+
+You can also specify and optional migration name to switch between older versions:
+```sh
+dotnet ef database update $NAME
+```
 
 ### Running the Server:
 Servers should be started in the following order:
