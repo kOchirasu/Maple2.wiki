@@ -2,6 +2,7 @@ Docker images are automatically published:
 - [maple2-world](https://github.com/kOchirasu/Maple2/pkgs/container/maple2-world)
 - [maple2-login](https://github.com/kOchirasu/Maple2/pkgs/container/maple2-login)
 - [maple2-game](https://github.com/kOchirasu/Maple2/pkgs/container/maple2-game)
+- [maple2-web](https://github.com/kOchirasu/Maple2/pkgs/container/maple2-web)
 
 ## Download
 - [Docker Desktop](https://www.docker.com/products/docker-desktop)
@@ -12,6 +13,7 @@ Docker images are automatically published:
 docker pull ghcr.io/kochirasu/maple2-world:latest
 docker pull ghcr.io/kochirasu/maple2-login:latest
 docker pull ghcr.io/kochirasu/maple2-game:latest
+docker pull ghcr.io/kochirasu/maple2-web:latest
 ```
 
 ### Tag Images:
@@ -19,6 +21,7 @@ docker pull ghcr.io/kochirasu/maple2-game:latest
 docker tag ghcr.io/kochirasu/maple2-world maple2-world:dev
 docker tag ghcr.io/kochirasu/maple2-login maple2-login:dev
 docker tag ghcr.io/kochirasu/maple2-game maple2-game:dev
+docker tag ghcr.io/kochirasu/maple2-game maple2-web:dev
 ```
 
 ### Cleanup Old Images (Optional):
@@ -26,6 +29,7 @@ docker tag ghcr.io/kochirasu/maple2-game maple2-game:dev
 docker rmi ghcr.io/kochirasu/maple2-world
 docker rmi ghcr.io/kochirasu/maple2-login
 docker rmi ghcr.io/kochirasu/maple2-game
+docker rmi ghcr.io/kochirasu/maple2-web
 ```
 
 ## Ingesting Metadata (`maple-data`)
