@@ -73,6 +73,9 @@ Using EF Core CLI (running in powershell):
 dotnet ef database update
 ```
 
+#### Seeding the Database (`game-server`):
+Run SQL queries in [Maple2.Database/sql](https://github.com/kOchirasu/Maple2/tree/master/Maple2.Database/sql)
+
 #### Creating a Migration:
 When making changes to the schema (`Maple2.Database.Model`), you will need to generate a migration to apply the changes to existing tables. This can be done by running:
 ```sh
